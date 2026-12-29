@@ -1,11 +1,17 @@
-# Arduino
+# сборка
+build/
 *.bin
 *.elf
-*.hex
-build/
+*.map
+
+# чужие игровые файлы и личные данные не публикуем
+*.wad
+*.nes
+pacman.*
+82s*
+
+# редакторы и ОС
 .vscode/
 .idea/
-
-# OS/editor files
 .DS_Store
 Thumbs.db

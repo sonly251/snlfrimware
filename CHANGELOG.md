@@ -1,6 +1,12 @@
-# Changelog — v10.0
+# Changelog
 
-- Set the source-code version label to v10.0 in both ESP32 variants.
-- Added release-ready firmware assets for standard ESP32 and OLED wiring variants.
-- Added flashing notes and source layout documentation.
-- Kept the supplied prebuilt firmware binaries unchanged.
+## v14.0
+
+- Переход на ESP32-S3 N16R8 и цветной экран ST7789 320×170.
+- Звук через I2S (MAX98357A), SD-карта.
+- Игры и развлечения: Mario, Dendy/NES, Pac-Man на эмуляторе, DOOM с SD, интернет-радио, кубик Рубика.
+- Система: рабочий стол, BIOS, пароль, будильник, блокнот, обновление прошивки с SD, USB-флешка и USB-геймпад.
+
+## v10.0
+
+- Версии для ESP32 с OLED 128×64 (ветка `legacy-v10`).
