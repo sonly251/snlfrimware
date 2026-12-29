@@ -53,14 +53,6 @@
 
 Они лежат в папке [**sdcard**](sdcard), а готовым архивом `sdcard_public.zip` их можно скачать в [**Releases**](../../releases/latest). Содержимое архива распакуйте в корень SD-карты.
 
-Файлы игр DOOM, Mario и Pac-Man в набор не входят, добавьте свои копии:
-
-```
-system files/doom/doom.wad      (подойдёт бесплатный shareware doom1.wad)
-system files/mario/mario.nes
-system files/pacman/            pacman.6e .6f .6h .6j .5e .5f, 82s123.7f, 82s126.4a, 82s126.1m
-```
-
 ## Веб-пульт
 
 Управление консолью из браузера телефона или компьютера. Своей точки доступа консоль не создаёт: она и ваше устройство должны быть в одной Wi-Fi-сети.
