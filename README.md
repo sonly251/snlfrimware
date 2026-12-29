@@ -98,8 +98,6 @@ system files/pacman/            pacman.6e .6f .6h .6j .5e .5f, 82s123.7f, 82s126
 
 Версии v10.0 для обычного ESP32 с OLED 128×64 лежат в ветке [`legacy-v10`](../../tree/legacy-v10). В них **отсутствует много функций** текущей версии.
 
-<img src="images/snlfrimware.jpg" alt="Первые версии SNL GAMING на ESP32 и OLED" width="360">
-
 ## Лицензия
 
 [GPL-3.0](LICENSE). В проекте используются:
