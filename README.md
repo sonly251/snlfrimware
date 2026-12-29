@@ -51,12 +51,15 @@
 
 ## 📁 Файлы для SD-карты
 
-> ### 👉 [**СКАЧАТЬ ФАЙЛЫ SD-КАРТЫ В TELEGRAM**](https://t.me/snlfimware)
-> Канал: **https://t.me/snlfimware**
+Они лежат в папке [**sdcard**](sdcard), а готовым архивом `sdcard_public.zip` их можно скачать в [**Releases**](../../releases/latest). Содержимое архива распакуйте в корень SD-карты.
 
-Базовый набор есть прямо здесь: [**sdcard_public.zip**](sdcard/sdcard_public.zip). Распакуйте его в корень SD-карты.
+Файлы игр DOOM, Mario и Pac-Man в набор не входят, добавьте свои копии:
 
-Файлы игр DOOM, Mario и Pac-Man в набор не входят, добавьте свои копии. Для DOOM подойдёт бесплатный shareware `doom1.wad` в `system files/doom/`.
+```
+system files/doom/doom.wad      (подойдёт бесплатный shareware doom1.wad)
+system files/mario/mario.nes
+system files/pacman/            pacman.6e .6f .6h .6j .5e .5f, 82s123.7f, 82s126.4a, 82s126.1m
+```
 
 ## Веб-пульт
 
